@@ -2,50 +2,46 @@
 
 ### 🚀 Full-Stack Developer | Python • Django • JavaScript
 
-I build practical, responsive web applications that solve real-world problems.
+> Building practical, responsive web applications that solve real-world problems.
 
-I'm passionate about **full-stack development, backend engineering, automation, and continuously improving through hands-on projects.**
+I'm a developer passionate about **full-stack development, backend engineering, automation, and building useful software solutions**.
+
+I enjoy turning real-world problems into functional applications while continuously improving my skills through hands-on projects, problem solving, and learning.
 
 ---
 
-## 🧑‍💻 About Me
+## 👨‍💻 About Me
 
 - 🚀 Building full-stack web applications and practical software projects
 - 🐍 Working with **Python & Django**
 - ⚡ Developing interactive applications with **JavaScript**
 - 🎨 Building responsive interfaces with **HTML, CSS & Bootstrap**
 - 🧠 Improving my problem-solving and software engineering skills
-- 🔍 Interested in building useful technology for real-world problems
-- 🎯 Working towards becoming a stronger **Full-Stack Developer**
+- 🔧 Interested in web development, backend development and automation
+- 🎯 Working towards becoming a strong **Full-Stack Developer**
 
 ---
 
-# 🛠️ Tech Stack
+## ⚡ Tech Stack
 
 ### 💻 Languages
 
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-### ⚙️ Frameworks & Tools
+### 🧩 Frameworks & Tools
 
-<p>
-<img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"/>
-<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
-</p>
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
 ### 🗄️ Database
 
-<p>
-<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
-</p>
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
 ---
 
@@ -53,20 +49,25 @@ I'm passionate about **full-stack development, backend engineering, automation, 
 
 ## 🏙️ Urban Services
 
-A full-stack Django platform connecting customers with local service providers.
+### Full-Stack Django Service Booking Platform
 
-**Highlights**
+A full-stack web application connecting customers with local service providers such as plumbers, cleaners and electricians.
 
-- 👤 Customer & service-provider workflows
-- 📅 Booking management
-- 🔎 Service discovery and filtering
-- 🧠 Smart provider-service matching
-- 📍 Browser geolocation
+### ✨ Highlights
+
+- 👤 Customer registration and authentication
+- 🔐 Role-based customer/provider workflows
+- 🔎 Service discovery and category filtering
+- 📅 Booking and scheduling system
+- 📍 Browser-based geolocation
 - 🗺️ Google Maps integration
-- 🛡️ Admin management
-- 🔐 Privacy-aware customer information handling
+- 🤝 Smart provider-service matching
+- 📊 Customer and provider dashboards
+- 🔒 Privacy-aware customer information handling
+- 🛠️ Admin management dashboard
+- 📱 Responsive user interface
 
-**Tech:** `Python` `Django` `JavaScript` `HTML` `CSS` `Bootstrap` `SQLite`
+**Tech:** `Python` `Django` `JavaScript` `HTML5` `CSS3` `Bootstrap` `SQLite`
 
 ---
 
@@ -74,94 +75,86 @@ A full-stack Django platform connecting customers with local service providers.
 
 A web application focused on discovering and managing home-based services.
 
-**Tech:** `JavaScript` `HTML` `CSS`
+**Tech:** `JavaScript` `HTML5` `CSS3`
 
 ---
 
 ## 🎓 Student Management System
 
-A Python-based student management application designed to organize and manage student-related information.
+A web-based application designed to organize and manage student-related information and workflows.
 
-**Tech:** `Python`
+**Tech:** `Web Development` `JavaScript` `HTML5` `CSS3`
 
 ---
 
 ## 🥛 MilkPro Management
 
-A web application focused on managing milk-related operations and records.
+A web application focused on managing milk-related operations and information.
 
-**Tech:** `JavaScript` `HTML` `CSS`
-
----
-
-# 📊 GitHub Statistics
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=JashuaGummalla&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="180"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=JashuaGummalla&theme=tokyonight&hide_border=true" height="180"/>
-</p>
+**Tech:** `Web Development` `JavaScript` `HTML5` `CSS3`
 
 ---
 
-# 📈 Most Used Languages
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JashuaGummalla&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
-
----
-
-# 🎯 Current Focus
+# 🧠 What I Like Building
 
 ```text
-Full-Stack Development
-        ↓
-Python & Django
-        ↓
-JavaScript & Frontend
-        ↓
-Database & Backend Systems
-        ↓
-Real-World Projects
-        ↓
-Continuous Learning 🚀
+🌐 Full-Stack Web Applications
+🐍 Django & Python Applications
+⚡ Interactive JavaScript Applications
+🔐 Authentication & Role-Based Systems
+📊 Management Dashboards
+📅 Booking & Service Platforms
+🗺️ Location-Based Applications
+🤖 Automation & Practical Software Solutions
 ```
 
 ---
 
-# 🧠 Developer Journey
+# 📈 Developer Journey
 
-| Area | Focus |
-|---|---|
-| 🐍 Python | Backend Development |
-| 🌐 Django | Full-Stack Applications |
-| ⚡ JavaScript | Interactive Web Experiences |
-| 🎨 Frontend | Responsive UI/UX |
-| 🗄️ Databases | Data Management |
-| 🧩 Problem Solving | Algorithms & Application Logic |
+```text
+Full-Stack Development    ██████████████████░░  90%
+Python / Django           ████████████████░░░░  80%
+JavaScript                ███████████████░░░░░  75%
+Frontend Development      ██████████████░░░░░░  70%
+Problem Solving           ████████████████░░░░  80%
+```
+
+> Always learning. Always building. Always improving.
+
+---
+
+# 💡 What I'm Currently Focused On
+
+- 🚀 Building better full-stack applications
+- 🐍 Strengthening Python & Django development
+- ⚡ Improving JavaScript skills
+- 🧠 Developing stronger problem-solving abilities
+- 🎨 Creating cleaner and more responsive UI/UX
+- 🔧 Turning real-world ideas into working software
 
 ---
 
 # 🤝 Let's Connect
 
-I'm always interested in **learning, building, collaborating and exploring new ideas.**
+I'm always interested in **learning, building and collaborating on interesting projects.**
 
-<p>
-<a href="https://github.com/JashuaGummalla">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+If you're interested in web development, software engineering or building something useful together, feel free to connect.
 
-<a href="https://www.linkedin.com/in/jashuagummalla/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-</p>
+### 🌐 Connect With Me
+
+[![GitHub](https://img.shields.io/badge/GitHub-JashuaGummalla-181717?style=for-the-badge&logo=github)](https://github.com/JashuaGummalla)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jashua_Gummalla-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/jashuagummalla/)
 
 ---
 
+## ⭐ Thanks for visiting!
+
+```text
+Code • Create • Learn • Improve 🚀
+```
+
 <p align="center">
-
-### 💻 Code • 🚀 Create • 🧠 Learn • 🔥 Improve
-
-**Thanks for visiting my profile!**
-
+  <b>Thanks for stopping by my profile! 👋</b>
 </p>
